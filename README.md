@@ -1,1 +1,3 @@
-# Curr-culo
+# Curriculo
+
+Meu currículo com experiências e conhecimentos.
